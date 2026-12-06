@@ -158,8 +158,9 @@ export default function Portfolio() {
           <section className="hero wrap" id="home">
             <div className="hero-content">
               <div className="hero-badges">
-                <span className="hero-badge">Role · AI Software Engineer</span>
-                <span className="hero-badge">Based in · San Francisco, CA</span>
+                <span className="hero-badge">
+                  Open to Software Engineer and Applied AI Engineer roles in the USA.
+                </span>
               </div>
               <h1>
                 {firstName} <em>{surname.join(" ")}</em>
