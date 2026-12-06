@@ -111,7 +111,7 @@ const staticSite = process.env.STATIC_SITE === "true";
   await page.getByRole("button", { name: /All work/ }).click();
   assert.equal(await page.locator("#work .project-card").count(), 3);
   assert.equal(await page.getByRole("tablist").count(), 0);
-  assert.equal(await page.locator(".experience-timeline article").count(), 4);
+  assert.equal(await page.locator(".experience-timeline article").count(), 5);
   for (const role of await page.locator(".experience-timeline article").all()) {
     assert(await role.isVisible(), "Every experience entry is expanded");
   }
@@ -141,9 +141,37 @@ const staticSite = process.env.STATIC_SITE === "true";
       .evaluateAll((sections) => sections.map((section) => section.id)),
     ["home", "experience", "skills", "work", "contact"],
   );
+  const timeline = page.locator("#journey-timeline");
+  const bachelors = timeline.locator("#vjti");
+  assert.deepEqual(
+    (
+      await timeline
+        .locator("article")
+        .evaluateAll((cards) => cards.map((card) => card.id))
+    ).slice(-2),
+    ["bank-of-america-engineer", "vjti"],
+  );
+  assert.equal(
+    await bachelors.locator(".role-category").innerText(),
+    "Education",
+  );
+  assert.equal(await bachelors.locator(".role-date").innerText(), "2013-2017");
+  assert.equal(
+    await bachelors.locator(".experience-company").innerText(),
+    "Veermata Jijabai Technological Institute",
+  );
+  assert.equal(
+    await bachelors.getByRole("heading").innerText(),
+    "B.Tech in Computer Engineering",
+  );
+  assert.equal(
+    await bachelors.locator(".role-location").innerText(),
+    "Mumbai, India",
+  );
   const journey = page.getByRole("group", { name: "Filter journey" });
   await journey.getByRole("button", { name: "Education", exact: true }).click();
-  assert.equal(await page.locator("#journey-timeline article").count(), 1);
+  assert.equal(await page.locator("#journey-timeline article").count(), 2);
+  assert(await bachelors.isVisible());
   assert.match(
     await page.locator("#journey-timeline").innerText(),
     /George Mason University/,
@@ -153,8 +181,9 @@ const staticSite = process.env.STATIC_SITE === "true";
     .click();
   assert.equal(await page.locator("#journey-timeline article").count(), 3);
   assert.equal(await page.locator("#george-mason").count(), 0);
+  assert.equal(await bachelors.count(), 0);
   await journey.getByRole("button", { name: "All", exact: true }).click();
-  assert.equal(await page.locator("#journey-timeline article").count(), 4);
+  assert.equal(await page.locator("#journey-timeline article").count(), 5);
   assert.match(
     await page.locator(".nav-clock").innerText(),
     /\d{1,2}:\d{2} (AM|PM) PT/,

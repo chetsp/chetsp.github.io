@@ -45,9 +45,12 @@ Developed concurrent processing, API testing, and production monitoring tools.
 - Built Java and Grafana monitoring dashboards to track transactions and system health, reducing downtime by 70%.
 Details: https://chetsp.github.io/#bank-of-america-engineer
 
+### B.Tech in Computer Engineering — Veermata Jijabai Technological Institute (2013-2017)
+Details: https://chetsp.github.io/#vjti
+
 ## Education
 - M.S. in Computer Science (Machine Learning) — George Mason University, 2026. Graduate study.
-- BTech in Computer Engineering — Veermata Jijabai Technological Institute, 2017. Completed.
+- B.Tech in Computer Engineering — Veermata Jijabai Technological Institute, 2017. Completed.
 
 ## Key outcomes
 - 55M+ daily calculations automated. https://chetsp.github.io/#bank-of-america-senior

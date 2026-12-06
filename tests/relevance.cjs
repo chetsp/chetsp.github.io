@@ -105,7 +105,7 @@ const base = (process.env.BASE_URL || "http://127.0.0.1:3000").replace(
   });
   const semantic = await nojs.newPage();
   await semantic.goto(base);
-  assert.equal(await semantic.locator(".experience-card").count(), 4);
+  assert.equal(await semantic.locator(".experience-card").count(), 5);
   assert.equal(await semantic.locator("#work .project-card").count(), 3);
   assert.equal(
     await semantic.locator("#skills .expertise-tools > li").count(),

@@ -34,8 +34,7 @@ for (const entry of experience)
   lines.push(
     "",
     `### ${entry.role} — ${entry.company} (${entry.date})`,
-    entry.team,
-    entry.summary,
+    ...[entry.team, entry.summary].filter(Boolean),
     ...entry.bullets.map((b) => "- " + b),
     `Details: ${home}#${entry.id}`,
   );

@@ -70,7 +70,7 @@ export const education = [
   },
   {
     institution: "Veermata Jijabai Technological Institute",
-    degree: "BTech in Computer Engineering",
+    degree: "B.Tech in Computer Engineering",
     concentration: "",
     year: "2017",
     status: "Completed",
@@ -251,6 +251,7 @@ export const experience = [
   {
     relevance: ["ai"] as HiringLens[],
     id: "george-mason",
+    category: "Education" as const,
     company: "George Mason University",
     role: "M.S. in Computer Science",
     team: "Machine Learning Concentration",
@@ -300,6 +301,16 @@ export const experience = [
       "Built Java and Grafana monitoring dashboards to track transactions and system health, reducing downtime by 70%.",
     ],
     logo: "bank-of-america",
+  },
+  {
+    relevance: [] as HiringLens[],
+    id: "vjti",
+    category: "Education" as const,
+    company: education[1].institution,
+    role: education[1].degree,
+    date: "2013-2017",
+    location: "Mumbai, India",
+    bullets: [],
   },
 ];
 export type CapabilityId = "agents" | "systems" | "product" | "cloud";

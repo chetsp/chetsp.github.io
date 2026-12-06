@@ -22,7 +22,7 @@ export const profileStructuredData = {
       sameAs: [profile.github, profile.linkedin],
       knowsAbout: tools.map((tool) => tool.name),
       hasOccupation: experience
-        .filter((entry) => entry.company !== "George Mason University")
+        .filter((entry) => entry.category !== "Education")
         .map((entry) => ({
           "@type": "Occupation",
           name: entry.role,

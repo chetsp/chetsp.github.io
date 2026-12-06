@@ -3301,7 +3301,7 @@ em {
 .expertise-card:nth-child(3) {
   --card-accent: var(--coral);
 }
-#george-mason,
+[data-category="Education"],
 .project-card.violet,
 .case-main.violet,
 .expertise-card:nth-child(4) {
@@ -3435,6 +3435,10 @@ em {
 .experience-timeline::before {
   width: 2px;
   background: var(--card-edge);
+}
+.timeline-marker.timeline-marker-dot {
+  border-color: transparent;
+  background: transparent;
 }
 .timeline-marker::before {
   content: "";
