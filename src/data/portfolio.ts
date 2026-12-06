@@ -266,6 +266,25 @@ export const experience = [
     logo: "tesla",
   },
   {
+    relevance: [] as HiringLens[],
+    id: "george-mason-teaching-assistant",
+    company: "George Mason University",
+    role: "Graduate Teaching Assistant",
+    date: "Jan 2026 — May 2026",
+    location: "Virginia",
+    summary:
+      "Supported instruction and assessment for CS 530, developing coursework materials, grading assignments, and mentoring 100+ students through weekly office hours on mathematical proofs, complexity analysis, and algorithms.",
+    journeyTags: [
+      "CS 530",
+      "Algorithms",
+      "Complexity Analysis",
+      "Mathematical Proofs",
+      "Mentoring",
+    ],
+    bullets: [],
+    logo: "george-mason",
+  },
+  {
     relevance: ["ai"] as HiringLens[],
     id: "george-mason",
     category: "Education" as const,
@@ -274,17 +293,16 @@ export const experience = [
     date: "Dec 2026",
     location: "Virginia",
     summary:
-      "Graduate coursework and research focused on machine learning, distributed systems, retrieval, and reliable agentic AI workflows, while mentoring 40+ students in algorithms, probability, and complexity analysis as a Graduate Teaching Assistant.",
+      "Graduate coursework and research focused on machine learning, distributed systems, retrieval, and reliable agentic AI workflows.",
     journeyTags: [
       "Machine Learning",
       "Distributed Systems",
+      "Retrieval",
       "Agentic AI",
-      "Teaching Assistant",
     ],
     bullets: [
       "Study machine learning methods and distributed systems, with a focus on applying them to reliable agentic workflows.",
       "Explore Model Context Protocol, retrieval, and tool integration in applied AI systems.",
-      "As a Graduate Teaching Assistant, mentor 40+ students in graph algorithms, probability, complexity analysis, and structured problem-solving.",
     ],
     logo: "george-mason",
   },

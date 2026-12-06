@@ -19,11 +19,14 @@ Built an MCP-powered logistics AI platform enabling 20+ production agents (cutti
 - Designed and delivered a shipping cost management platform, automating creation, approval, and resolution workflows across 500+ carrier charge types, preventing approximately $500K in incorrect billing.
 Details: https://chetsp.github.io/#tesla
 
+### Graduate Teaching Assistant — George Mason University (Jan 2026 — May 2026)
+Supported instruction and assessment for CS 530, developing coursework materials, grading assignments, and mentoring 100+ students through weekly office hours on mathematical proofs, complexity analysis, and algorithms.
+Details: https://chetsp.github.io/#george-mason-teaching-assistant
+
 ### M.S. in Computer Science (Machine Learning Concentration) — George Mason University (Dec 2026)
-Graduate coursework and research focused on machine learning, distributed systems, retrieval, and reliable agentic AI workflows, while mentoring 40+ students in algorithms, probability, and complexity analysis as a Graduate Teaching Assistant.
+Graduate coursework and research focused on machine learning, distributed systems, retrieval, and reliable agentic AI workflows.
 - Study machine learning methods and distributed systems, with a focus on applying them to reliable agentic workflows.
 - Explore Model Context Protocol, retrieval, and tool integration in applied AI systems.
-- As a Graduate Teaching Assistant, mentor 40+ students in graph algorithms, probability, complexity analysis, and structured problem-solving.
 Details: https://chetsp.github.io/#george-mason
 
 ### Senior Software Engineer — Bank of America (Dec 2021 — Jul 2025)
