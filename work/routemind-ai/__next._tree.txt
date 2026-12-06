@@ -1,6 +1,6 @@
-:HL["/_next/static/chunks/3xtowjg9avh8d.css","style"]
+:HL["/_next/static/chunks/3s7_g3hdr16t1.css","style"]
 :HC["/",""]
 3:[["children",{"s":"__PAGE__","h":160}]]
 2:[["children",{"s":{"n":"slug","t":"d","k":"routemind-ai","s":[]},"h":96,"c":"$Q3"}]]
 1:[["children",{"s":"work","h":96,"c":"$Q2"}]]
-0:{"b":"j4N9ziCVqYfQ-hw1DUgru","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"g9CwOCFrQzcQyFje4Fvwl","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
