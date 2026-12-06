@@ -6,11 +6,9 @@ import { experience } from "@/data/portfolio";
 
 function ImpactText({ text }: { text: string }) {
   return text
-    .split(
-      /(55M\+ daily calculations|52% higher task throughput|\$800K annual infrastructure savings)/g,
-    )
+    .split(/(20\+ production agents|15M\+ calculations|\$800K)/g)
     .map((part, index) =>
-      /^(55M\+|52%|\$800K)/.test(part) ? (
+      /^(20\+|15M\+|\$800K)/.test(part) ? (
         <strong key={index}>{part}</strong>
       ) : (
         part
@@ -80,10 +78,12 @@ export default function ExperienceTimeline() {
             </div>
             <h3 id={`${entry.id}-title`}>{entry.role}</h3>
             {entry.team && <p className="experience-team">{entry.team}</p>}
-            <div className="role-location">
-              <MapPin size={12} />
-              {entry.location}
-            </div>
+            {entry.location && (
+              <div className="role-location">
+                <MapPin size={12} />
+                {entry.location}
+              </div>
+            )}
             {entry.summary && <p className="role-summary">{entry.summary}</p>}
             {entry.bullets.length > 0 && (
               <ul>

@@ -1,68 +1,68 @@
 # Chetana Patel
-> Software & Applied AI Engineer. 8+ years scaling mission-critical financial infrastructure at Bank of America, now building reliable AI agents and factory software.
+> Software & Applied AI Engineer. Software Engineer with 8+ years of experience translating complex stakeholder requirements into end-to-end technical solutions across financial services and supply chain logistics. Skilled in enterprise integrations, production troubleshooting, data validation, test automation, and cross-functional collaboration.
 
 Website: https://chetsp.github.io/
 GitHub: https://github.com/chetsp
 LinkedIn: https://www.linkedin.com/in/cschetanapatel/
 
 ## Hiring relevance
-- **Applied AI & Agents:** Tesla’s Carrier Rate Creation assistant, RouteMind AI, MCP/LangGraph, and machine learning study.
-- **Backend & Distributed Systems:** 55M+ daily calculations, Go/Python scheduling, Kafka event streams, and $800K annual savings.
+- **Applied AI & Agents:** Tesla’s MCP-powered logistics AI platform, RouteMind AI, MCP/LangGraph, and machine learning study.
+- **Backend & Distributed Systems:** Margin processing across 15M+ calculations, API load testing, Kafka event streams, and $800K annual infrastructure savings.
 
 ## Career and education
 
-### Software Engineering Intern — Tesla (Summer 2026)
-Factory Software Team
-Manufacturing infrastructure and Carrier Rate Creation workflows.
-- Built manufacturing infrastructure workflows, connecting factory software requirements with operational processes.
-- Designed a conversational AI assistant for Carrier Rate Creation, with structured validation of required inputs before changes could proceed.
-- Included human-in-the-loop safeguards so users could review proposed actions and resolve incomplete requests.
+### Software Engineering Intern — Tesla (Jun 2026 — Aug 2026)
+Supply Chain & Logistics
+Built an MCP-powered logistics AI platform, centralized carrier dispute management, and automated shipping cost workflows across supply chain operations.
+- Built a configurable logistics AI platform integrating custom agents with enterprise APIs, SQL databases, and third-party tools through MCP; enabled deployment of 20+ production agents, reducing manual effort by 77%.
+- Partnered with logistics stakeholders to translate fragmented, email-based carrier dispute workflows into a centralized Angular and C#/.NET application, reducing dispute resolution time from days to hours, contributing additional annual recoveries of $750K.
+- Designed and delivered a shipping cost management platform, automating creation, approval, and resolution workflows across 500+ carrier charge types, preventing approximately $500K in incorrect billing.
 Details: https://chetsp.github.io/#tesla
 
-### M.S. in Computer Science — George Mason University (2026)
-Machine Learning Concentration
+### M.S. in Computer Science (Machine Learning Concentration) — George Mason University (Dec 2026)
 Graduate coursework and research focus in machine learning, distributed systems, and agentic AI workflows.
 - Study machine learning methods and distributed systems, with a focus on applying them to reliable agentic workflows.
 - Explore Model Context Protocol, retrieval, and tool integration in applied AI systems.
 - As a Graduate Teaching Assistant, mentor 40+ students in graph algorithms, probability, complexity analysis, and structured problem-solving.
 Details: https://chetsp.github.io/#george-mason
 
-### Senior Software Engineer — Bank of America (2022 — 2025)
-Asset Valuation & Data Platforms
-Built backend processing and event-driven services for financial calculations and margin workflows.
-- Automated 55M+ daily calculations through a distributed processing framework on Linux clusters. Caching and concurrency reduced latency by two-thirds.
-- Built a distributed task scheduler with Go workers and Python orchestration and monitoring, delivering 52% higher task throughput and fault-tolerant execution across services.
-- Replaced legacy messaging with Kafka event streams and REST APIs, improving performance by 85% and generating $800K annual infrastructure savings.
-- Redesigned Margin Call Processing with event-driven microservices handling 10M+ financial contract calculations per day, delivering margin calls 6 hours sooner and removing 10 hours of daily manual review.
-- Integrated Docker-based CI/CD with AWS and GCP deployments, accelerating releases by 40% and reducing manual intervention by 50%.
+### Senior Software Engineer — Bank of America (Dec 2021 — Jul 2025)
+Global Investment Markets (Risk & Margin)
+Led applied AI solutions, high-scale margin processing optimization, data quality engineering, and mission-critical production support for Global Investment Markets.
+- Collaborated directly with operations stakeholders to develop and deploy a real-time NLP classification solution for margin approval workflows, reducing daily manual alerts from 15K to 3K (80%) and accelerating decision-making.
+- Worked with Product and business stakeholders to define and implement data quality rules for options trading pipelines, improving data accuracy by 95% and reducing processing errors by 65%.
+- Led an applied AI research initiative to evaluate the reliability of LLM-generated code, building a Python-based benchmarking framework to assess correctness, efficiency, and maintainability across multiple models; demonstrated a 14.6% improvement in code correctness through prompt optimization.
+- Led a performance engineering POC to validate margin processing scalability, reducing execution time by 63% (8 to 3 hours) across 15M+ calculations through distributed computing and caching optimizations while validating production SLA readiness.
+- Owned production support as the primary escalation engineer for business-critical applications, leading incident triage, root cause analysis, and permanent fixes while collaborating with IT and business stakeholders to minimize operational disruption.
+- Architected and delivered an end-to-end margin call messaging service using IBM MQ and REST APIs, optimizing message processing and system integration to improve API performance and reduce server load.
 Details: https://chetsp.github.io/#bank-of-america-senior
 
-### Software Engineer — Bank of America (2017 — 2022)
-Backend Services & Developer Infrastructure
-Developed concurrent processing, API testing, and production monitoring tools.
-- Built a concurrent Python interpreter processing 1M+ call logs in under 10 seconds, reducing manual effort by 72%.
-- Developed a multiprocessing API load-testing framework for 3,000+ calls, saving approximately 450 engineering hours.
-- Built Java and Grafana monitoring dashboards to track transactions and system health, reducing downtime by 70%.
+### Software Engineer I & II — Bank of America (Jun 2017 — Dec 2021)
+Enterprise Technology
+Engineered enterprise-wide API load-testing frameworks and high-throughput Kafka event streaming services.
+- Built a reusable Python multiprocessing framework for API performance and load testing, supporting 3,000+ API calls and saving approximately 450 engineering hours.
+- Engineered a Kafka-based streaming service integrated with REST APIs, improving message processing performance by 85% and reducing annual infrastructure costs by $800K.
 Details: https://chetsp.github.io/#bank-of-america-engineer
 
-### B.Tech in Computer Engineering — Veermata Jijabai Technological Institute (2013-2017)
+### B.Tech. in Computer Engineering — Veermata Jijabai Technological Institute (May 2017)
+Undergraduate foundation in computer engineering, algorithms, data structures, and software systems.
 Details: https://chetsp.github.io/#vjti
 
 ## Education
-- M.S. in Computer Science (Machine Learning) — George Mason University, 2026. Graduate study.
-- B.Tech in Computer Engineering — Veermata Jijabai Technological Institute, 2017. Completed.
+- M.S. in Computer Science (Machine Learning) — George Mason University, Dec 2026. Graduate study.
+- B.Tech. in Computer Engineering — Veermata Jijabai Technological Institute, May 2017. Completed.
 
 ## Key outcomes
-- 55M+ daily calculations automated. https://chetsp.github.io/#bank-of-america-senior
-- 52% higher task throughput. https://chetsp.github.io/#bank-of-america-senior
-- $800K annual infrastructure savings. https://chetsp.github.io/#bank-of-america-senior
+- 15M+ margin processing calculations validated. https://chetsp.github.io/#bank-of-america-senior
+- 63% lower margin execution time. https://chetsp.github.io/#bank-of-america-senior
+- $800K annual infrastructure savings. https://chetsp.github.io/#bank-of-america-engineer
 - 3 open-source case studies. https://chetsp.github.io/#work
 
 ## Selected open-source projects
 
 ### RouteMind AI
-Shipment planning with LangGraph, PydanticAI, FastAPI, and Chroma. Validates multi-leg routing constraints and asks for missing parameters before generating a plan.
-Stack: LangGraph, PydanticAI, FastAPI, Chroma, PostgreSQL.
+AI-powered freight planning application that converts natural language shipment requests into optimized multi-leg routes based on cost, delivery deadlines, carrier capacity, and handling constraints, using Hybrid RAG (MiniLM, ChromaDB, BM25, and Reciprocal Rank Fusion) for citation-backed recommendations.
+Stack: Python, FastAPI, LangGraph, PydanticAI, ChromaDB, MiniLM, BM25.
 Architecture: Shipment request → Typed extraction → LangGraph orchestration → Hybrid evidence retrieval → Deterministic optimizer → Verified plan + citations.
 Scope: Uses synthetic carriers, schedules, and prices. Supports planning and comparison; does not book shipments or return live freight quotes.
 Case study: https://chetsp.github.io/work/routemind-ai/
@@ -90,14 +90,14 @@ Repository: https://github.com/chetsp/AI-Modernization
 - **Claude** (Open Source): Multilingual explanations and learning activities. Case study: Gita Guru. https://chetsp.github.io/work/gita-guru
 - **LangGraph** (Open Source): Persistent orchestration across clarification and planning. Case study: RouteMind AI. https://chetsp.github.io/work/routemind-ai
 - **PydanticAI** (Open Source): Typed extraction with validated model outputs. Case study: RouteMind AI. https://chetsp.github.io/work/routemind-ai
-- **MCP** (Tesla): Tool boundaries for enterprise integrations. Experience: Tesla · Factory Software Team. https://chetsp.github.io/#tesla
+- **MCP** (Tesla): Tool boundaries for enterprise integrations. Experience: Tesla · Supply Chain & Logistics. https://chetsp.github.io/#tesla
 - **Google ADK** (Exploration): Evaluating Google ADK for tool-based agent orchestration. Exploration: Agent orchestration research. https://chetsp.github.io/work/routemind-ai
 - **RAG** (Open Source): Retrieve carrier evidence before explaining a plan. Case study: RouteMind AI. https://chetsp.github.io/work/routemind-ai
 - **Evals** (Open Source): Check extraction, retrieval, and constraint behavior. Case study: RouteMind AI. https://chetsp.github.io/work/routemind-ai
 - **Python** (BofA · Production): Distributed orchestration, processing, and API services. Experience: Bank of America · Senior Software Engineer. https://chetsp.github.io/#bank-of-america-senior
-- **Go** (BofA · Production): Concurrent workers for distributed task execution. Experience: Bank of America · Senior Software Engineer. https://chetsp.github.io/#bank-of-america-senior
+- **Go** (BofA · Production): Concurrent workers for distributed task execution.
 - **Java** (BofA · Production): Transaction monitoring and backend engineering. Experience: Bank of America · Software Engineer. https://chetsp.github.io/#bank-of-america-engineer
-- **Kafka** (BofA · Production): Event streams for financial calculation workflows. Experience: Bank of America · Senior Software Engineer. https://chetsp.github.io/#bank-of-america-senior
+- **Kafka** (BofA · Production): Event streams for financial calculation workflows. Experience: Bank of America · Software Engineer I & II. https://chetsp.github.io/#bank-of-america-engineer
 - **Distributed Scheduling** (BofA · Production): Queue work, coordinate workers, and handle failures. Experience: Bank of America · Senior Software Engineer. https://chetsp.github.io/#bank-of-america-senior
 - **C/C++** (Engineering toolkit): Systems programming and concurrency foundations. Experience: Engineering foundations. https://chetsp.github.io/#bank-of-america-engineer
 - **TypeScript** (Open Source): Typed interfaces and component contracts. Case study: Survey Application Modernization. https://chetsp.github.io/work/ai-modernization
@@ -118,6 +118,14 @@ Repository: https://github.com/chetsp/AI-Modernization
 - **Grafana** (BofA · Production): Operational dashboards for transactions and health. Experience: Bank of America · Software Engineer. https://chetsp.github.io/#bank-of-america-engineer
 - **SQL** (Tesla · Data): Structured queries and durable application data. Experience: Tesla · Logistics AI. https://chetsp.github.io/#tesla
 - **CI/CD** (BofA · Production): Automated build and release workflows. Experience: Bank of America · Senior Software Engineer. https://chetsp.github.io/#bank-of-america-senior
+- **Angular** (Tesla): Angular for the carrier dispute management application.
+- **C#/.NET** (Tesla): C#/.NET for the carrier dispute management application.
+- **Flask** (Résumé): Flask web framework.
+- **gRPC** (Résumé): gRPC remote procedure calls.
+- **PyTest** (Résumé): PyTest test automation.
+- **Elasticsearch** (Résumé): Elasticsearch search and indexing.
+- **IBM MQ** (BofA): IBM MQ for margin call messaging.
+- **GitHub Actions** (Résumé): GitHub Actions workflow automation.
 
 ## Contact and résumé
 - Email: mailto:patelkchetana@gmail.com

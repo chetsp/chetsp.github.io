@@ -35,7 +35,7 @@ const nav = [
 const heroStickers = [
   { label: "AI Agents", Icon: Sparkles },
   { label: "MCP & Tools", Icon: Plug },
-  { label: "55M+ Scale", Icon: Server },
+  { label: "20+ AI Agents", Icon: Server },
   { label: "Factory AI", Icon: Cpu },
   { label: "ML Systems", Icon: Network },
 ];
@@ -333,7 +333,10 @@ export default function Portfolio() {
                         </h3>
                         <p>{p.description}</p>
                         <div className="tags">
-                          {p.tags.slice(0, 4).map((t) => (
+                          {(p.slug === "routemind-ai"
+                            ? p.tags
+                            : p.tags.slice(0, 4)
+                          ).map((t) => (
                             <span key={t}>{t}</span>
                           ))}
                         </div>

@@ -117,18 +117,18 @@ const staticSite = process.env.STATIC_SITE === "true";
   }
   assert.match(
     await page.locator("#bank-of-america-senior").innerText(),
-    /55M\+ daily calculations/,
+    /15M\+ calculations/,
   );
   assert.match(
     await page.locator("#bank-of-america-senior").innerText(),
-    /52% higher task throughput/,
+    /reducing execution time by 63%/,
   );
   assert.match(
-    await page.locator("#bank-of-america-senior").innerText(),
-    /\$800K annual infrastructure savings/,
+    await page.locator("#bank-of-america-engineer").innerText(),
+    /reducing annual infrastructure costs by \$800K/,
   );
-  assert.equal(await page.locator("#skills .expertise-tools > li").count(), 33);
-  assert.equal(await page.locator("#skills .expertise-context").count(), 33);
+  assert.equal(await page.locator("#skills .expertise-tools > li").count(), 41);
+  assert.equal(await page.locator("#skills .expertise-context").count(), 41);
   assert.equal(
     await page
       .locator("#about,#assistant,.floating-guide,.metrics,.hiring-lenses")
@@ -155,14 +155,14 @@ const staticSite = process.env.STATIC_SITE === "true";
     await bachelors.locator(".role-category").innerText(),
     "Education",
   );
-  assert.equal(await bachelors.locator(".role-date").innerText(), "2013-2017");
+  assert.equal(await bachelors.locator(".role-date").innerText(), "May 2017");
   assert.equal(
     await bachelors.locator(".experience-company").innerText(),
     "Veermata Jijabai Technological Institute",
   );
   assert.equal(
     await bachelors.getByRole("heading").innerText(),
-    "B.Tech in Computer Engineering",
+    "B.Tech. in Computer Engineering",
   );
   assert.equal(
     await bachelors.locator(".role-location").innerText(),

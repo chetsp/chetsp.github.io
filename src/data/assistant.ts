@@ -15,10 +15,10 @@ function roleAnswer(id: string) {
 export function localAnswer(question: string): string {
   const q = question.toLowerCase();
   if (/tesla|carrier|manufactur/.test(q)) return roleAnswer("tesla");
+  if (/800k|annual infrastructure|kafka/.test(q))
+    return roleAnswer("bank-of-america-engineer");
   if (
-    /bank|bofa|financ|data platform|metric|impact|scale|million|800k|saving/.test(
-      q,
-    )
+    /bank|bofa|financ|data platform|metric|impact|scale|million|saving/.test(q)
   )
     return roleAnswer("bank-of-america-senior");
   const project = projects.find(

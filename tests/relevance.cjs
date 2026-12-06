@@ -27,7 +27,7 @@ const base = (process.env.BASE_URL || "http://127.0.0.1:3000").replace(
   );
   assert.match(
     await page.locator(".hero-description").innerText(),
-    /financial infrastructure.*reliable AI agents/,
+    /8\+ years of experience translating complex stakeholder requirements/,
   );
   for (const theme of ["dark", "light"]) {
     if ((await page.locator("html").getAttribute("class")) !== theme)
@@ -80,8 +80,8 @@ const base = (process.env.BASE_URL || "http://127.0.0.1:3000").replace(
     "Tesla",
     "Bank of America",
     "George Mason University",
-    "55M+",
-    "52%",
+    "15M+",
+    "63%",
     "$800K",
     "RouteMind AI",
     "Gita Guru",
@@ -89,11 +89,7 @@ const base = (process.env.BASE_URL || "http://127.0.0.1:3000").replace(
     "patelkchetana@gmail.com",
   ])
     assert(text.includes(value), value);
-  assert(
-    text.includes(
-      "https://chetsp.github.io/work/routemind-ai/",
-    ),
-  );
+  assert(text.includes("https://chetsp.github.io/work/routemind-ai/"));
   await page.goto(base + "/work/routemind-ai/");
   assert.equal(
     await page.locator('link[rel="canonical"]').getAttribute("href"),
@@ -109,7 +105,7 @@ const base = (process.env.BASE_URL || "http://127.0.0.1:3000").replace(
   assert.equal(await semantic.locator("#work .project-card").count(), 3);
   assert.equal(
     await semantic.locator("#skills .expertise-tools > li").count(),
-    33,
+    41,
   );
   for (const content of await semantic
     .locator(".experience-card,#work .project-card,.expertise-card")

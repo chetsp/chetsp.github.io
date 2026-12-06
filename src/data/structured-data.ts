@@ -33,7 +33,7 @@ export const profileStructuredData = {
         name: education[0].institution,
         url: education[0].url,
         description:
-          "M.S. in Computer Science, Machine Learning concentration (2026); graduate teaching and study in algorithms, machine learning, distributed systems, and agentic workflows.",
+          "M.S. in Computer Science, Machine Learning concentration (Dec 2026); graduate teaching and study in algorithms, machine learning, distributed systems, and agentic workflows.",
       },
       alumniOf: {
         "@type": "CollegeOrUniversity",
@@ -44,7 +44,8 @@ export const profileStructuredData = {
         "@type": "EducationalOccupationalCredential",
         name: education[1].degree,
         credentialCategory: "Bachelor degree",
-        description: "Veermata Jijabai Technological Institute, Mumbai, 2017.",
+        description:
+          "Veermata Jijabai Technological Institute, Mumbai, India, May 2017.",
       },
       subjectOf: {
         "@type": "CreativeWork",

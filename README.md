@@ -91,7 +91,7 @@ With the app running, execute `npm run test:themes` (with `BASE_URL` and optiona
 
 ## Relevance, Action & Trust
 
-Technical Expertise groups all 33 tools by their existing capability assignments and displays their existing usage labels.
+Technical Expertise groups all 41 tools by their existing capability assignments and displays their existing usage labels.
 
 `src/data/portfolio.ts` contains the profile, education, experience, hiring lenses, metrics, project case studies, tool badges/proof links, and recruiter questions. The assistant reads these records rather than maintaining separate career claims. Direct résumé downloads, copy-email feedback, GitHub, and LinkedIn remain the primary actions; there is no contact form.
 
