@@ -1730,6 +1730,15 @@ em {
     padding: 16px;
   }
 }
+@media (801px <= width <= 850px) {
+  .navbar {
+    padding-inline: 26px;
+    gap: 14px;
+  }
+  .nav-links {
+    gap: 14px;
+  }
+}
 @media (max-width: 800px) {
   .wrap {
     width: calc(100% - 40px);

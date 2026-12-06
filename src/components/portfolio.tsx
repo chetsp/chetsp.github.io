@@ -109,7 +109,7 @@ export default function Portfolio() {
       <div className="site">
         <header className="nav-shell">
           <nav className="navbar" aria-label="Main navigation">
-            <a href="#" className="brand">
+            <a href="#" className="brand whitespace-nowrap">
               <span className="monogram">
                 c<span>p</span>
                 <i />
