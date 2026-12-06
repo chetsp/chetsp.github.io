@@ -167,9 +167,6 @@ export default function Portfolio() {
               <p className="hero-intro">{profile.title}</p>
               <p className="hero-description">{profile.tagline}</p>
               <div className="hero-buttons">
-                <a href="#work" className="button primary">
-                  Explore my work <ArrowUpRight size={16} />
-                </a>
                 <a href={profile.resume} className="button secondary" download>
                   <ArrowDownToLine size={15} /> Download résumé
                 </a>
