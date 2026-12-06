@@ -1,20 +1,8 @@
 "use client";
 import { useState } from "react";
 import Image from "next/image";
-import { ArrowUpRight, MapPin } from "lucide-react";
+import { MapPin } from "lucide-react";
 import { experience } from "@/data/portfolio";
-
-function ImpactText({ text }: { text: string }) {
-  return text
-    .split(/(20\+ production agents|15M\+ calculations|\$800K)/g)
-    .map((part, index) =>
-      /^(20\+|15M\+|\$800K)/.test(part) ? (
-        <strong key={index}>{part}</strong>
-      ) : (
-        part
-      ),
-    );
-}
 
 const journeyFilters = ["All", "Experience", "Education"] as const;
 
@@ -84,19 +72,12 @@ export default function ExperienceTimeline() {
                 {entry.location}
               </div>
             )}
-            {entry.summary && <p className="role-summary">{entry.summary}</p>}
-            {entry.bullets.length > 0 && (
-              <ul>
-                {entry.bullets.map((bullet) => (
-                  <li key={bullet} data-relevance={entry.relevance.join(" ")}>
-                    <ArrowUpRight size={12} />
-                    <span>
-                      <ImpactText text={bullet} />
-                    </span>
-                  </li>
-                ))}
-              </ul>
-            )}
+            <p className="role-summary">{entry.summary}</p>
+            <ul className="journey-tags" aria-label="Skills and focus areas">
+              {entry.journeyTags.map((tag) => (
+                <li key={tag}>{tag}</li>
+              ))}
+            </ul>
           </article>
         ))}
       </div>

@@ -2320,19 +2320,35 @@ em {
   line-height: 1.8;
   margin-top: 20px;
 }
-.experience-timeline li {
-  font-size: 13px;
-  line-height: 1.85;
+.experience-card .journey-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 0;
 }
-.experience-timeline li > span {
-  color: var(--text-secondary);
+.journey-tags > li {
+  display: block;
+  margin: 0;
+  padding: 2px 9px;
+  border: 2px solid #000;
+  border-radius: 999px;
+  background: var(--lilac);
+  color: var(--ink);
+  font-family: var(--portfolio-mono);
+  font-size: 11px;
+  line-height: 1.5;
 }
-.experience-timeline li strong {
-  color: var(--text);
-  font-weight: 600;
+.journey-tags > li:nth-child(5n + 2) {
+  background: var(--mint);
 }
-.experience-timeline ul {
-  margin-bottom: 0;
+.journey-tags > li:nth-child(5n + 3) {
+  background: var(--sky);
+}
+.journey-tags > li:nth-child(5n + 4) {
+  background: var(--lemon);
+}
+.journey-tags > li:nth-child(5n + 5) {
+  background: var(--coral);
 }
 .featured-experience {
   border-color: var(--accent-border);

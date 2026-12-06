@@ -248,7 +248,14 @@ export const experience = [
     date: "Jun 2026 — Aug 2026",
     location: "Fremont, CA",
     summary:
-      "Built an MCP-powered logistics AI platform, centralized carrier dispute management, and automated shipping cost workflows across supply chain operations.",
+      "Built an MCP-powered logistics AI platform enabling 20+ production agents (cutting manual effort by 77%), centralized email-based carrier dispute workflows into an Angular and C#/.NET app ($750K additional annual recoveries), and automated shipping cost workflows across 500+ carrier charge types (preventing ~$500K in incorrect billing).",
+    journeyTags: [
+      "AI Engineering",
+      "MCP",
+      "Angular",
+      "C#/.NET",
+      "SQL",
+    ],
     bullets: [
       "Built a configurable logistics AI platform integrating custom agents with enterprise APIs, SQL databases, and third-party tools through MCP; enabled deployment of 20+ production agents, reducing manual effort by 77%.",
       "Partnered with logistics stakeholders to translate fragmented, email-based carrier dispute workflows into a centralized Angular and C#/.NET application, reducing dispute resolution time from days to hours, contributing additional annual recoveries of $750K.",
@@ -265,7 +272,13 @@ export const experience = [
     date: "Dec 2026",
     location: "Virginia",
     summary:
-      "Graduate coursework and research focus in machine learning, distributed systems, and agentic AI workflows.",
+      "Graduate coursework and research focused on machine learning, distributed systems, retrieval, and reliable agentic AI workflows, while mentoring 40+ students in algorithms, probability, and complexity analysis as a Graduate Teaching Assistant.",
+    journeyTags: [
+      "Machine Learning",
+      "Distributed Systems",
+      "Agentic AI",
+      "Teaching Assistant",
+    ],
     bullets: [
       "Study machine learning methods and distributed systems, with a focus on applying them to reliable agentic workflows.",
       "Explore Model Context Protocol, retrieval, and tool integration in applied AI systems.",
@@ -281,7 +294,15 @@ export const experience = [
     team: "Global Investment Markets (Risk & Margin)",
     date: "Dec 2021 — Jul 2025",
     summary:
-      "Led applied AI solutions, high-scale margin processing optimization, data quality engineering, and mission-critical production support for Global Investment Markets.",
+      "Delivered real-time NLP alert classification (cutting daily alerts by 80%), options data quality rules (95% accuracy), an LLM code-reliability benchmarking framework, 63% faster distributed margin processing across 15M+ calculations, IBM MQ/REST messaging, and primary production escalation ownership.",
+    journeyTags: [
+      "Applied AI & NLP",
+      "Python",
+      "Distributed Systems",
+      "IBM MQ",
+      "REST APIs",
+      "Production Engineering",
+    ],
     bullets: [
       "Collaborated directly with operations stakeholders to develop and deploy a real-time NLP classification solution for margin approval workflows, reducing daily manual alerts from 15K to 3K (80%) and accelerating decision-making.",
       "Worked with Product and business stakeholders to define and implement data quality rules for options trading pipelines, improving data accuracy by 95% and reducing processing errors by 65%.",
@@ -300,7 +321,14 @@ export const experience = [
     team: "Enterprise Technology",
     date: "Jun 2017 — Dec 2021",
     summary:
-      "Engineered enterprise-wide API load-testing frameworks and high-throughput Kafka event streaming services.",
+      "Engineered a reusable Python multiprocessing API load-testing framework supporting 3,000+ calls (saving ~450 engineering hours) and a Kafka-based REST streaming service that boosted performance by 85% and saved $800K annually.",
+    journeyTags: [
+      "Software Engineering",
+      "Python",
+      "Kafka",
+      "API Load Testing",
+      "REST APIs",
+    ],
     bullets: [
       "Built a reusable Python multiprocessing framework for API performance and load testing, supporting 3,000+ API calls and saving approximately 450 engineering hours.",
       "Engineered a Kafka-based streaming service integrated with REST APIs, improving message processing performance by 85% and reducing annual infrastructure costs by $800K.",
@@ -317,6 +345,11 @@ export const experience = [
     location: "Mumbai, India",
     summary:
       "Undergraduate foundation in computer engineering, algorithms, data structures, and software systems.",
+    journeyTags: [
+      "Computer Engineering",
+      "Algorithms",
+      "Data Structures",
+    ],
     bullets: [],
   },
 ];

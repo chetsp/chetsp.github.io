@@ -113,7 +113,10 @@ const staticSite = process.env.STATIC_SITE === "true";
   assert.equal(await page.getByRole("tablist").count(), 0);
   assert.equal(await page.locator(".experience-timeline article").count(), 5);
   for (const role of await page.locator(".experience-timeline article").all()) {
-    assert(await role.isVisible(), "Every experience entry is expanded");
+    assert(await role.isVisible(), "Every Journey card is visible");
+    assert.equal(await role.locator(".role-summary").count(), 1);
+    assert.equal(await role.locator("ul:not(.journey-tags)").count(), 0);
+    assert(await role.locator(".journey-tags li").count() >= 3);
   }
   assert.match(
     await page.locator("#bank-of-america-senior").innerText(),
@@ -121,11 +124,11 @@ const staticSite = process.env.STATIC_SITE === "true";
   );
   assert.match(
     await page.locator("#bank-of-america-senior").innerText(),
-    /reducing execution time by 63%/,
+    /63% faster distributed margin processing/,
   );
   assert.match(
     await page.locator("#bank-of-america-engineer").innerText(),
-    /reducing annual infrastructure costs by \$800K/,
+    /saved \$800K annually/,
   );
   assert.equal(await page.locator("#skills .expertise-tools > li").count(), 41);
   assert.equal(await page.locator("#skills .expertise-context").count(), 41);
