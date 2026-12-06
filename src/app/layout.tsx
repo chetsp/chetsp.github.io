@@ -2,10 +2,8 @@ import type { Metadata } from "next";
 import ThemeProvider from "@/components/theme-provider";
 import { profile } from "@/data/portfolio";
 import { siteUrl, structuredDataJson } from "@/data/structured-data";
-import "@fontsource/inter/400.css";
-import "@fontsource/inter/500.css";
-import "@fontsource/inter/600.css";
-import "@fontsource-variable/bricolage-grotesque";
+import "@fontsource-variable/plus-jakarta-sans";
+import "@fontsource-variable/jetbrains-mono";
 import "@fontsource/instrument-serif/latin-400-italic.css";
 import "./globals.css";
 export const metadata: Metadata = {

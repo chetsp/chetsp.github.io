@@ -205,7 +205,11 @@ export default function Portfolio() {
           <section id="skills" className="section wrap">
             <Reveal>
               <SectionTitle
-                title="Technical Expertise"
+                title={
+                  <>
+                    Technical <em>Expertise</em>
+                  </>
+                }
                 description="Four areas of engineering practice, with the tools and implementation details behind them."
               />
             </Reveal>
@@ -216,7 +220,11 @@ export default function Portfolio() {
               <div className="section-title-row">
                 <SectionTitle
                   eyebrow="THINGS I'VE BUILT"
-                  title="Selected Works"
+                  title={
+                    <>
+                      Selected <em>Works</em>
+                    </>
+                  }
                   description="Implementation details, architecture decisions, and source code for selected projects."
                 />
                 <a

@@ -1,5 +1,8 @@
 @import "tailwindcss";
 :root {
+  --portfolio-sans: "Plus Jakarta Sans Variable", sans-serif;
+  --portfolio-serif: "Instrument Serif", Georgia, serif;
+  --portfolio-mono: "JetBrains Mono Variable", monospace;
   --bg: #fffcf6;
   --panel: #ffffff;
   --line: #d8d0c4;
@@ -107,9 +110,7 @@ body {
   background-image: radial-gradient(var(--paper-dot) 1px, transparent 1px);
   background-size: 22px 22px;
   color: var(--text);
-  font:
-    14px/1.65 "Inter",
-    sans-serif;
+  font: 14px/1.65 var(--portfolio-sans);
   -webkit-font-smoothing: antialiased;
 }
 button,
@@ -168,7 +169,7 @@ h2,
 h3,
 h4,
 .brand {
-  font-family: "Bricolage Grotesque Variable", sans-serif;
+  font-family: var(--portfolio-sans);
 }
 h1,
 h2,
@@ -249,7 +250,7 @@ em {
   border: 1px solid var(--accent-border);
   border-radius: 10px;
   color: var(--lime);
-  font: 600 22px/29px "Bricolage Grotesque Variable";
+  font: 600 22px/29px var(--portfolio-sans);
   text-align: center;
   letter-spacing: -4px;
   padding-right: 4px;
@@ -480,7 +481,7 @@ em {
   align-items: center;
 }
 .metric strong {
-  font-family: "Bricolage Grotesque Variable";
+  font-family: var(--portfolio-sans);
   font-size: 29px;
   font-weight: 500;
   letter-spacing: -1px;
@@ -539,7 +540,7 @@ em {
 }
 .eyebrow > span {
   color: var(--text-secondary);
-  font: 8px monospace;
+  font: 8px var(--portfolio-mono);
   border-right: 1px solid var(--line);
   padding-right: 10px;
 }
@@ -690,7 +691,7 @@ em {
 }
 .experience-card h3 {
   font-size: 22px;
-  font-weight: 500;
+  font-weight: 700;
   letter-spacing: -0.7px;
   margin-bottom: 5px;
 }
@@ -791,7 +792,7 @@ em {
   align-items: center;
   justify-content: space-between;
   color: var(--green-text);
-  font: 7px "Inter";
+  font: 7px var(--portfolio-sans);
   letter-spacing: 1px;
 }
 .art-bottom {
@@ -804,7 +805,7 @@ em {
   align-items: center;
 }
 .art-bottom > span {
-  font-family: "Bricolage Grotesque Variable";
+  font-family: var(--portfolio-sans);
   font-size: 13px;
   color: var(--green-text);
 }
@@ -844,7 +845,7 @@ em {
   outline: 1px solid var(--green-border);
 }
 .route-point span {
-  font: 7px monospace;
+  font: 7px var(--portfolio-mono);
   letter-spacing: 1px;
   color: var(--green-text);
 }
@@ -953,7 +954,7 @@ em {
 }
 .language-art > span:nth-child(2) {
   color: var(--violet-text);
-  font-family: "Bricolage Grotesque Variable";
+  font-family: var(--portfolio-sans);
   font-size: 21px;
   transform: rotate(0);
 }
@@ -1052,7 +1053,7 @@ em {
 }
 .project-info h3 {
   font-size: 20px;
-  font-weight: 500;
+  font-weight: 700;
   letter-spacing: -0.5px;
   margin: 10px 0 11px;
 }
@@ -1181,7 +1182,7 @@ em {
   border-radius: 50%;
 }
 .chat-label {
-  font: 6px monospace;
+  font: 6px var(--portfolio-mono);
   color: var(--text-secondary);
   margin-left: auto;
   letter-spacing: 1px;
@@ -1292,9 +1293,6 @@ em {
 }
 .contact-section .section-heading h2 {
   margin-inline: auto;
-}
-.contact-section .section-heading h2 > em {
-  font-weight: 700;
 }
 .contact-section .section-heading > p {
   margin-inline: auto;
@@ -1559,7 +1557,7 @@ em {
 }
 .case-main h1 {
   font-size: 56px;
-  font-weight: 500;
+  font-weight: 800;
   letter-spacing: -2px;
   line-height: 1.2;
   margin-bottom: 20px;
@@ -1584,7 +1582,7 @@ em {
 }
 .case-summary h3 {
   font-size: 25px;
-  font-weight: 500;
+  font-weight: 700;
   margin: 12px 0 5px;
   color: var(--lime);
 }
@@ -1604,7 +1602,7 @@ em {
 .case-section h2 {
   font-size: 29px;
   letter-spacing: -1px;
-  font-weight: 500;
+  font-weight: 700;
   line-height: 1.4;
 }
 .case-section > p {
@@ -1649,7 +1647,7 @@ em {
   border-bottom: 1px solid var(--line);
 }
 .decision > span {
-  font: 11px monospace;
+  font: 11px var(--portfolio-mono);
   color: var(--accent-text);
   padding-top: 5px;
 }
@@ -1676,9 +1674,9 @@ em {
   gap: 30px;
 }
 .next-project strong {
-  font-family: "Bricolage Grotesque Variable";
+  font-family: var(--portfolio-sans);
   font-size: 19px;
-  font-weight: 500;
+  font-weight: 700;
 }
 .next-project svg {
   margin-left: auto;
@@ -2290,7 +2288,7 @@ em {
   background: var(--accent-surface);
   border-radius: 9px;
   color: var(--lime);
-  font: 500 16px "Bricolage Grotesque Variable";
+  font: 500 16px var(--portfolio-sans);
 }
 .experience-company {
   font-size: 15px;
@@ -2598,9 +2596,7 @@ em {
 }
 .diagram-node text {
   fill: var(--text);
-  font:
-    9px "Inter",
-    sans-serif;
+  font: 9px var(--portfolio-sans);
 }
 .diagram-node-accent rect {
   fill: var(--accent-surface);
@@ -2624,9 +2620,7 @@ em {
 }
 .diagram-caption {
   fill: var(--text-secondary);
-  font:
-    8px "Inter",
-    sans-serif;
+  font: 8px var(--portfolio-sans);
 }
 .diagram-window > rect:first-child,
 .diagram-cluster {
@@ -3458,13 +3452,11 @@ em {
 .section-heading .section-kicker {
   margin-bottom: 8px;
   color: var(--text-secondary);
-  font:
-    600 11px/1.4 "Inter",
-    sans-serif;
+  font: 500 11px/1.4 var(--portfolio-mono);
   letter-spacing: 0.14em;
 }
 .section-heading em {
-  font-family: Georgia, serif;
+  font-family: var(--portfolio-serif);
   font-weight: 400;
   font-style: italic;
   color: var(--accent-text);
@@ -3519,7 +3511,7 @@ em {
   position: relative;
 }
 .hero h1 > em {
-  font-family: "Instrument Serif", Georgia, serif;
+  font-family: var(--portfolio-serif);
   color: #f25c43;
   font-style: italic;
   font-weight: 400;
@@ -3648,4 +3640,12 @@ em {
   to {
     translate: 0 3px;
   }
+}
+
+.eyebrow,
+.nav-clock,
+.role-date,
+.tags > span,
+.expertise-tools li {
+  font-family: var(--portfolio-mono);
 }
