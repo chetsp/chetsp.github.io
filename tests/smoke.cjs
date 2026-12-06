@@ -111,7 +111,7 @@ const staticSite = process.env.STATIC_SITE === "true";
   await page.getByRole("button", { name: /All work/ }).click();
   assert.equal(await page.locator("#work .project-card").count(), 3);
   assert.equal(await page.getByRole("tablist").count(), 0);
-  assert.equal(await page.locator(".experience-timeline article").count(), 6);
+  assert.equal(await page.locator(".experience-timeline article").count(), 7);
   for (const role of await page.locator(".experience-timeline article").all()) {
     assert(await role.isVisible(), "Every Journey card is visible");
     assert.equal(await role.locator(".role-summary").count(), 1);
@@ -182,11 +182,11 @@ const staticSite = process.env.STATIC_SITE === "true";
   await journey
     .getByRole("button", { name: "Experience", exact: true })
     .click();
-  assert.equal(await page.locator("#journey-timeline article").count(), 4);
+  assert.equal(await page.locator("#journey-timeline article").count(), 5);
   assert.equal(await page.locator("#george-mason").count(), 0);
   assert.equal(await bachelors.count(), 0);
   await journey.getByRole("button", { name: "All", exact: true }).click();
-  assert.equal(await page.locator("#journey-timeline article").count(), 6);
+  assert.equal(await page.locator("#journey-timeline article").count(), 7);
   assert.match(
     await page.locator(".nav-clock").innerText(),
     /\d{1,2}:\d{2} (AM|PM) PT/,

@@ -11,6 +11,10 @@ LinkedIn: https://www.linkedin.com/in/cschetanapatel/
 
 ## Career and education
 
+### Graduate Teaching Assistant — George Mason University (Aug 2026 — Present)
+Leading instruction, lab support, and assessment for IT 104 (Introduction to Computing), grading assignments and mentoring 100+ undergraduate students through weekly office hours on core computing fundamentals, problem-solving, and digital literacy.
+Details: https://chetsp.github.io/#george-mason-it-104
+
 ### Software Engineering Intern — Tesla (Jun 2026 — Aug 2026)
 Supply Chain & Logistics
 Built an MCP-powered logistics AI platform enabling 20+ production agents (cutting manual effort by 77%), centralized email-based carrier dispute workflows into an Angular and C#/.NET app ($750K additional annual recoveries), and automated shipping cost workflows across 500+ carrier charge types (preventing ~$500K in incorrect billing).

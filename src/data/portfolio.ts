@@ -240,6 +240,25 @@ export const heroMetrics: {
 ];
 export const experience = [
   {
+    relevance: [] as HiringLens[],
+    id: "george-mason-it-104",
+    company: "George Mason University",
+    role: "Graduate Teaching Assistant",
+    date: "Aug 2026 — Present",
+    location: "Virginia",
+    summary:
+      "Leading instruction, lab support, and assessment for IT 104 (Introduction to Computing), grading assignments and mentoring 100+ undergraduate students through weekly office hours on core computing fundamentals, problem-solving, and digital literacy.",
+    journeyTags: [
+      "IT 104",
+      "Computing Fundamentals",
+      "Lab Instruction",
+      "Mentoring",
+      "Assessment",
+    ],
+    bullets: [],
+    logo: "george-mason",
+  },
+  {
     relevance: ["ai"] as HiringLens[],
     id: "tesla",
     company: "Tesla",
