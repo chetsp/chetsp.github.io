@@ -3,4 +3,4 @@
 3:[["children",{"s":"__PAGE__","h":160}]]
 2:[["children",{"s":{"n":"slug","t":"d","k":"ai-modernization","s":[]},"h":96,"c":"$Q3"}]]
 1:[["children",{"s":"work","h":64,"c":"$Q2"}]]
-0:{"b":"aRlS3exaUgRcOOs0h18zn","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
+0:{"b":"NyBeUjpAAPRkpYRNX8j-7","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
