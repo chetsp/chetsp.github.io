@@ -255,6 +255,8 @@ export const experience = [
       "Angular",
       "C#/.NET",
       "SQL",
+      "Grok",
+      "Claude Code",
     ],
     bullets: [
       "Built a configurable logistics AI platform integrating custom agents with enterprise APIs, SQL databases, and third-party tools through MCP; enabled deployment of 20+ production agents, reducing manual effort by 77%.",
